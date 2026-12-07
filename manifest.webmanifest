@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "공통국어2 기말 학습실",
+  "short_name": "공통국어2",
+  "description": "본문·분석·문제·해설을 오프라인에서 학습하는 공통국어2 학습실",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f2ed",
+  "theme_color": "#172d33",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
